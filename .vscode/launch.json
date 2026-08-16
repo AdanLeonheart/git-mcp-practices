@@ -13,7 +13,12 @@
         "src.app:app",
         "--reload"
       ],
-      "jinja": true
+      "jinja": true,
+      "serverReadyAction": {
+        "pattern": "Uvicorn running on ([^\\s]+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
     }
   ]
 }
